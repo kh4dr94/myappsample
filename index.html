@@ -1,10 +1,325 @@
-<html>
-  <head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greenfield Academy - Excellence in Education</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Greenfield Academy</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="academics.html">Academics</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="btn-enroll">Enroll Now</a></li>
+            </ul>
+        </div>
+    </nav>
 
-    <title>my app</title>
-  </head>
-  <body>
-  this is my app!
-  login form
-  </body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Shaping Tomorrow's <span class="highlight">Leaders</span></h1>
+            <p>At Greenfield Academy, we nurture curiosity, inspire excellence, and empower students to reach their full potential in a supportive and innovative learning environment.</p>
+            <div class="hero-buttons">
+                <a href="about.html" class="btn btn-primary">Discover More</a>
+                <a href="contact.html" class="btn btn-secondary">Apply Now</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">25+</span>
+                    <span class="stat-label">Years of Excellence</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">98%</span>
+                    <span class="stat-label">Graduation Rate</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Expert Teachers</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">1200+</span>
+                    <span class="stat-label">Happy Students</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose <span class="highlight">Greenfield Academy</span></h2>
+                <p>We provide a holistic education that prepares students for the challenges of the modern world</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Academic Excellence</h3>
+                    <p>Rigorous curriculum designed to challenge and inspire students at every level, with personalized learning paths.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Modern Laboratories</h3>
+                    <p>State-of-the-art science and computer labs equipped with the latest technology for hands-on learning.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <h3>Sports & Athletics</h3>
+                    <p>Comprehensive sports programs that develop teamwork, discipline, and physical fitness in our students.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Arts & Culture</h3>
+                    <p>Vibrant arts programs including music, drama, visual arts, and creative writing to nurture creativity.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Small Class Sizes</h3>
+                    <p>Maintaining a 15:1 student-to-teacher ratio ensures every child receives individual attention and support.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Global Perspective</h3>
+                    <p>International exchange programs and multicultural activities that broaden students' worldview.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our <span class="highlight">Programs</span></h2>
+                <p>Tailored educational programs for every stage of your child's development</p>
+            </div>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-image program-img-1"></div>
+                    <div class="program-content">
+                        <span class="program-level">Ages 3-5</span>
+                        <h3>Early Years</h3>
+                        <p>A nurturing environment where young learners develop foundational skills through play-based learning.</p>
+                        <a href="academics.html" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-image program-img-2"></div>
+                    <div class="program-content">
+                        <span class="program-level">Ages 6-11</span>
+                        <h3>Primary School</h3>
+                        <p>Building strong academic foundations while encouraging curiosity and a love for learning.</p>
+                        <a href="academics.html" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="program-card">
+                    <div class="program-image program-img-3"></div>
+                    <div class="program-content">
+                        <span class="program-level">Ages 12-18</span>
+                        <h3>Secondary School</h3>
+                        <p>Preparing students for higher education and beyond with advanced coursework and career guidance.</p>
+                        <a href="academics.html" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Parents <span class="highlight">Say</span></h2>
+                <p>Hear from our community about their experience at Greenfield Academy</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Greenfield Academy has been transformative for our daughter. The teachers are passionate and truly care about each student's growth."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div>
+                            <strong>Sarah Mitchell</strong>
+                            <span>Parent of Grade 5 Student</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"The balance between academics and extracurriculars is perfect. My son has developed confidence and leadership skills."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JR</div>
+                        <div>
+                            <strong>James Rodriguez</strong>
+                            <span>Parent of Grade 8 Student</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"We chose Greenfield for its community feel and high standards. Three years later, it remains the best decision we've made."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">LP</div>
+                        <div>
+                            <strong>Linda Park</strong>
+                            <span>Parent of Grade 3 Student</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Give Your Child the Best Education?</h2>
+            <p>Join our community of learners and leaders. Admissions are now open for the upcoming academic year.</p>
+            <div class="cta-buttons">
+                <a href="contact.html" class="btn btn-primary">Apply Now</a>
+                <a href="about.html" class="btn btn-outline">Schedule a Visit</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Greenfield Academy</span>
+                    </div>
+                    <p>Empowering students with knowledge, character, and skills to thrive in an ever-changing world since 1999.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="academics.html">Academics</a></li>
+                        <li><a href="contact.html">Admissions</a></li>
+                        <li><a href="#">Events</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="academics.html">Early Years</a></li>
+                        <li><a href="academics.html">Primary School</a></li>
+                        <li><a href="academics.html">Secondary School</a></li>
+                        <li><a href="#">After School</a></li>
+                        <li><a href="#">Summer Camp</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Education Lane, Springfield</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@greenfieldacademy.edu</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 7:30 AM - 4:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Greenfield Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation Toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            navToggle.classList.toggle('active');
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Animate elements on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.feature-card, .program-card, .testimonial-card').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
 </html>
