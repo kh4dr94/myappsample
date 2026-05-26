@@ -6,11 +6,11 @@
 }
 
 :root {
-    --primary: #1a5276;
-    --primary-dark: #0e3a57;
-    --primary-light: #2980b9;
-    --accent: #e67e22;
-    --accent-light: #f39c12;
+    --primary: #1b5e20;
+    --primary-dark: #0d3b12;
+    --primary-light: #2e7d32;
+    --accent: #c6a700;
+    --accent-light: #d4b800;
     --text-dark: #2c3e50;
     --text-light: #7f8c8d;
     --text-white: #ffffff;
@@ -101,7 +101,7 @@ img {
     background: var(--accent-light);
     border-color: var(--accent-light);
     transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(230, 126, 34, 0.3);
+    box-shadow: 0 8px 25px rgba(198, 167, 0, 0.3);
 }
 
 .btn-secondary {
@@ -461,15 +461,15 @@ img {
 }
 
 .program-img-1 {
-    background: linear-gradient(135deg, #6c5ce7 0%, #a29bfe 100%);
+    background: linear-gradient(135deg, #1b5e20 0%, #4caf50 100%);
 }
 
 .program-img-2 {
-    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    background: linear-gradient(135deg, #0d3b12 0%, #2e7d32 100%);
 }
 
 .program-img-3 {
-    background: linear-gradient(135deg, #00b894 0%, #55efc4 100%);
+    background: linear-gradient(135deg, #c6a700 0%, #ffd740 100%);
 }
 
 .program-content {
